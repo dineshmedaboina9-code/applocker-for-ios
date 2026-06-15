@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+AppLocker.app/
+build/
+bin/
+
+# Log files
+*.log
+applock.log
+
+# Temporary/scratch files
+scratch/
